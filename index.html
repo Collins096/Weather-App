@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeatherNow | Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="weather-container">
+
+    <header class="header">
+      <h1>WeatherNow</h1>
+      <p>Your daily weather companion</p>
+    </header>
+
+    <section class="search-section">
+      <label for="city-select">Choose a city</label>
+
+      <select id="city-select">
+        <option value=""></option>
+        <option value="new york">New York</option>
+        <option value="los angeles">Los Angeles</option>
+        <option value="chicago">Chicago</option>
+        <option value="paris">Paris</option>
+        <option value="tokyo">Tokyo</option>
+        <option value="london">London</option>
+      </select>
+
+      <button id="get-weather-btn">Get Weather</button>
+    </section>
+
+    <section class="weather-display">
+
+      <h2 id="location">Select a city</h2>
+
+      <div class="weather-condition">
+        <img id="weather-icon" src="" alt="Weather icon">
+        <h3 id="weather-main"></h3>
+      </div>
+
+      <div class="temperature">
+        <p id="main-temperature">-- °C</p>
+        <p>Feels like: <span id="feels-like">--</span></p>
+      </div>
+
+      <div class="weather-details">
+
+        <div class="weather-card">
+          <h3>Humidity</h3>
+          <p id="humidity">--</p>
+        </div>
+
+        <div class="weather-card">
+          <h3>Wind Speed</h3>
+          <p id="wind">--</p>
+        </div>
+
+        <div class="weather-card">
+          <h3>Wind Gust</h3>
+          <p id="wind-gust">--</p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
